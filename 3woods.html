@@ -8,16 +8,13 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
-        
         body {
             font-family: 'Poppins', sans-serif;
             scroll-behavior: smooth;
         }
-        
         .title-font {
             font-family: 'Playfair Display', serif;
         }
-        
         .hero {
             background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('https://images.unsplash.com/photo-1600585152220-90363fe7e115?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
             background-size: cover;
@@ -25,43 +22,35 @@
             background-repeat: no-repeat;
             height: 80vh;
         }
-        
         .product-card:hover .product-overlay {
             opacity: 1;
             transform: translateY(0);
         }
-        
         .product-overlay {
             transition: all 0.3s ease;
             opacity: 0;
             transform: translateY(20px);
         }
-        
         /* Custom scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
         }
-        
         ::-webkit-scrollbar-track {
             background: #f1f1f1;
         }
-        
         ::-webkit-scrollbar-thumb {
             background: #a78b71;
             border-radius: 4px;
         }
-        
         ::-webkit-scrollbar-thumb:hover {
             background: #8a6e54;
         }
-        
         /* Mobile menu animation */
         .mobile-menu {
             transition: all 0.3s ease;
             max-height: 0;
             overflow: hidden;
         }
-        
         .mobile-menu.open {
             max-height: 500px;
         }
@@ -75,7 +64,6 @@
                 <div class="text-3xl title-font text-amber-800 font-bold mr-2">3</div>
                 <div class="text-3xl title-font text-amber-600 font-bold">Woods</div>
             </div>
-            
             <!-- Desktop Navigation -->
             <nav class="hidden md:flex space-x-8">
                 <a href="#home" class="text-amber-900 hover:text-amber-700 font-medium">Home</a>
@@ -83,13 +71,11 @@
                 <a href="#about" class="text-amber-900 hover:text-amber-700 font-medium">About</a>
                 <a href="#contact" class="text-amber-900 hover:text-amber-700 font-medium">Contact</a>
             </nav>
-            
             <!-- Mobile menu button -->
             <button id="menu-toggle" class="md:hidden text-amber-900 focus:outline-none">
                 <i class="fas fa-bars text-2xl"></i>
             </button>
         </div>
-        
         <!-- Mobile Navigation -->
         <div id="mobile-menu" class="mobile-menu md:hidden bg-white">
             <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
@@ -114,7 +100,6 @@
     <section id="products" class="py-16 bg-amber-50">
         <div class="container mx-auto px-4">
             <h2 class="title-font text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Our Handcrafted Collection</h2>
-            
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Beds Category -->
                 <div class="bg-white rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition duration-300">
@@ -129,7 +114,6 @@
                         <a href="#beds" class="inline-block bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-6 rounded-full transition duration-300">View Collection</a>
                     </div>
                 </div>
-                
                 <!-- Chairs Category -->
                 <div class="bg-white rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition duration-300">
                     <div class="relative overflow-hidden h-64">
@@ -143,7 +127,6 @@
                         <a href="#chairs" class="inline-block bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-6 rounded-full transition duration-300">View Collection</a>
                     </div>
                 </div>
-                
                 <!-- Tables Category -->
                 <div class="bg-white rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition duration-300">
                     <div class="relative overflow-hidden h-64">
@@ -165,53 +148,50 @@
     <section id="beds" class="py-16 bg-white">
         <div class="container mx-auto px-4">
             <h2 class="title-font text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Beds Collection</h2>
-            
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Bed 1 -->
                 <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1583845112203-29329902330b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Oak King Bed" class="w-full h-full object-cover">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/493930505_1269511374754805_8664185562859633150_n.jpg" alt="Wooden Bed" class="w-full h-full object-cover">
                         <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
-                            <h3 class="text-white title-font text-xl font-bold mb-2">Oak King Bed</h3>
-                            <p class="text-white text-sm text-center mb-4">Solid oak frame with hand-carved details and natural finish.</p>
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Wooden Bed</h3>
+                            <p class="text-white text-sm text-center mb-4">Handcrafted wooden bed with elegant design and sturdy construction.</p>
                             <a href="#bed1-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
                         </div>
                     </div>
                     <div class="p-4">
-                        <h3 class="text-amber-900 title-font text-xl font-bold">Oak King Bed</h3>
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Wooden Bed</h3>
                         <p class="text-amber-700">$1,200</p>
                     </div>
                 </div>
-                
                 <!-- Bed 2 -->
                 <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Walnut Platform Bed" class="w-full h-full object-cover">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/497720177_1285110416528234_1025726856440092802_n%20(1).jpg" alt="White Iron Bed" class="w-full h-full object-cover">
                         <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
-                            <h3 class="text-white title-font text-xl font-bold mb-2">Walnut Platform Bed</h3>
-                            <p class="text-white text-sm text-center mb-4">Low-profile platform bed with rich walnut tones and minimalist design.</p>
+                            <h3 class="text-white title-font text-xl font-bold mb-2">White Iron Bed</h3>
+                            <p class="text-white text-sm text-center mb-4">Elegant white iron bed with intricate details and sturdy construction.</p>
                             <a href="#bed2-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
                         </div>
                     </div>
                     <div class="p-4">
-                        <h3 class="text-amber-900 title-font text-xl font-bold">Walnut Platform Bed</h3>
-                        <p class="text-amber-700">$1,500</p>
+                        <h3 class="text-amber-900 title-font text-xl font-bold">White Iron Bed</h3>
+                        <p class="text-amber-700">$1,300</p>
                     </div>
                 </div>
-                
                 <!-- Bed 3 -->
                 <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Rustic Pine Bed" class="w-full h-full object-cover">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/549579585_1395285352177406_5060233732305750360_n%20(1).jpg" alt="Golden Iron Bed" class="w-full h-full object-cover">
                         <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
-                            <h3 class="text-white title-font text-xl font-bold mb-2">Rustic Pine Bed</h3>
-                            <p class="text-white text-sm text-center mb-4">Charming pine bed with visible wood grain and warm finish.</p>
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Golden Iron Bed</h3>
+                            <p class="text-white text-sm text-center mb-4">Luxurious golden iron bed with intricate details and elegant finish.</p>
                             <a href="#bed3-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
                         </div>
                     </div>
                     <div class="p-4">
-                        <h3 class="text-amber-900 title-font text-xl font-bold">Rustic Pine Bed</h3>
-                        <p class="text-amber-700">$950</p>
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Golden Iron Bed</h3>
+                        <p class="text-amber-700">$1,500</p>
                     </div>
                 </div>
             </div>
@@ -222,7 +202,6 @@
     <section id="chairs" class="py-16 bg-amber-100">
         <div class="container mx-auto px-4">
             <h2 class="title-font text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Chairs Collection</h2>
-            
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Chair 1 -->
                 <div class="product-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
@@ -239,7 +218,6 @@
                         <p class="text-amber-700">$250 each</p>
                     </div>
                 </div>
-                
                 <!-- Chair 2 -->
                 <div class="product-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
@@ -255,7 +233,6 @@
                         <p class="text-amber-700">$180 each</p>
                     </div>
                 </div>
-                
                 <!-- Chair 3 -->
                 <div class="product-card bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
@@ -277,55 +254,103 @@
 
     <!-- Tables Section -->
     <section id="tables" class="py-16 bg-white">
+        <!-- Small Wooden Tables -->
+        <div class="container mx-auto px-4 mb-16">
+            <h2 class="title-font text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Small Wooden Tables</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Table 4 -->
+                <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/493902504_1269511654754777_7425411307579123439_n.jpg" alt="Small Wooden Table 1" class="w-full h-full object-cover">
+                        <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Small Wooden Table</h3>
+                            <p class="text-white text-sm text-center mb-4">Handcrafted small table with elegant design.</p>
+                            <a href="#small-table1-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Small Wooden Table</h3>
+                        <p class="text-amber-700">$350</p>
+                    </div>
+                </div>
+                <!-- Table 5 -->
+                <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/493968106_1269511358088140_5533739887117118628_n.jpg" alt="Small Wooden Table 2" class="w-full h-full object-cover">
+                        <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Small Wooden Table</h3>
+                            <p class="text-white text-sm text-center mb-4">Compact table with beautiful wood grain.</p>
+                            <a href="#small-table2-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Small Wooden Table</h3>
+                        <p class="text-amber-700">$380</p>
+                    </div>
+                </div>
+                <!-- Table 6 -->
+                <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/118838622_154765202928911_6372471227050394912_n.jpg" alt="Small Wooden Table 3" class="w-full h-full object-cover">
+                        <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Small Wooden Table</h3>
+                            <p class="text-white text-sm text-center mb-4">Functional and stylish small table.</p>
+                            <a href="#small-table3-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Small Wooden Table</h3>
+                        <p class="text-amber-700">$320</p>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div class="container mx-auto px-4">
-            <h2 class="title-font text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Tables Collection</h2>
-            
+            <h2 class="title-font text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Dining & Coffee Tables</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Table 1 -->
                 <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Farmhouse Dining Table" class="w-full h-full object-cover">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/490588081_1253619876343955_1345238207718743238_n.jpg" alt="Colored Tables" class="w-full h-full object-cover">
                         <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
-                            <h3 class="text-white title-font text-xl font-bold mb-2">Farmhouse Dining Table</h3>
-                            <p class="text-white text-sm text-center mb-4">Reclaimed pine with natural imperfections for character.</p>
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Colored Tables</h3>
+                            <p class="text-white text-sm text-center mb-4">Vibrant colored tables with unique designs.</p>
                             <a href="#table1-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
                         </div>
                     </div>
                     <div class="p-4">
-                        <h3 class="text-amber-900 title-font text-xl font-bold">Farmhouse Dining Table</h3>
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Colored Tables</h3>
                         <p class="text-amber-700">$850</p>
                     </div>
                 </div>
-                
                 <!-- Table 2 -->
                 <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1604076913837-52ab5629fba9?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Live Edge Coffee Table" class="w-full h-full object-cover">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/494537816_1269511661421443_5009308461724157194_n.jpg" alt="Modern Wooden Tables" class="w-full h-full object-cover">
                         <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
-                            <h3 class="text-white title-font text-xl font-bold mb-2">Live Edge Coffee Table</h3>
-                            <p class="text-white text-sm text-center mb-4">Single slab of black walnut with natural bark edge.</p>
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Modern Wooden Tables</h3>
+                            <p class="text-white text-sm text-center mb-4">Contemporary design with clean lines and premium wood finish.</p>
                             <a href="#table2-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
                         </div>
                     </div>
                     <div class="p-4">
-                        <h3 class="text-amber-900 title-font text-xl font-bold">Live Edge Coffee Table</h3>
-                        <p class="text-amber-700">$1,100</p>
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Modern Wooden Tables</h3>
+                        <p class="text-amber-700">$950</p>
                     </div>
                 </div>
-                
                 <!-- Table 3 -->
                 <div class="product-card bg-amber-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition duration-300">
                     <div class="relative h-64 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Executive Desk" class="w-full h-full object-cover">
+                        <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/118200007_147979093607522_3631814994625097367_n.jpg" alt="Classic Wooden Tables" class="w-full h-full object-cover">
                         <div class="product-overlay absolute inset-0 bg-black bg-opacity-70 flex flex-col items-center justify-center p-4">
-                            <h3 class="text-white title-font text-xl font-bold mb-2">Executive Desk</h3>
-                            <p class="text-white text-sm text-center mb-4">Mahogany with leather inlay and brass hardware.</p>
+                            <h3 class="text-white title-font text-xl font-bold mb-2">Classic Wooden Tables</h3>
+                            <p class="text-white text-sm text-center mb-4">Timeless wooden tables with traditional craftsmanship.</p>
                             <a href="#table3-details" class="bg-amber-600 hover:bg-amber-700 text-white font-medium py-2 px-4 rounded-full transition duration-300">View Details</a>
                         </div>
                     </div>
                     <div class="p-4">
-                        <h3 class="text-amber-900 title-font text-xl font-bold">Executive Desk</h3>
-                        <p class="text-amber-700">$1,800</p>
+                        <h3 class="text-amber-900 title-font text-xl font-bold">Classic Wooden Tables</h3>
+                        <p class="text-amber-700">$750</p>
                     </div>
                 </div>
             </div>
@@ -337,18 +362,17 @@
     <div id="bed1-details" class="fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center p-4 hidden">
         <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto">
             <div class="sticky top-0 bg-white p-4 border-b flex justify-between items-center">
-                <h3 class="title-font text-2xl font-bold text-amber-900">Oak King Bed</h3>
+                <h3 class="title-font text-2xl font-bold text-amber-900">Wooden Bed</h3>
                 <button onclick="closeModal('bed1-details')" class="text-gray-500 hover:text-gray-700">
                     <i class="fas fa-times text-2xl"></i>
                 </button>
             </div>
             <div class="p-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
                 <div>
-                    <img src="https://images.unsplash.com/photo-1583845112203-29329902330b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Oak King Bed" class="w-full rounded-lg shadow-md">
+                    <img src="https://huggingface.co/spaces/qusaitwooo/3-woods/resolve/main/images/493930505_1269511374754805_8664185562859633150_n.jpg" alt="Wooden Bed" class="w-full rounded-lg shadow-md">
                 </div>
                 <div>
-                    <p class="text-amber-900 mb-6">A majestic centerpiece for your bedroom, crafted from solid oak with hand-carved details that showcase the natural beauty of the wood grain.</p>
-                    
+                    <p class="text-amber-900 mb-6">A beautiful centerpiece for your bedroom, crafted from solid wood with elegant design and sturdy construction that showcases natural wood beauty.</p>
                     <div class="mb-6">
                         <h4 class="title-font font-bold text-amber-900 mb-2">Details</h4>
                         <ul class="space-y-2">
@@ -374,11 +398,9 @@
                             </li>
                         </ul>
                     </div>
-                    
                     <p class="text-amber-900 mb-6">Each piece is unique with natural variations in the wood grain. Made to order with 6-8 week lead time.</p>
-                    
                     <div class="flex flex-wrap gap-4">
-                        <a href="https://wa.me/1234567890?text=I'm%20interested%20in%20the%20Oak%20King%20Bed" class="flex-1 bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-6 rounded-full text-center transition duration-300">
+                        <a href="https://wa.me/0586780012?text=I'm%20interested%20in%20the%20Oak%20King%20Bed" class="flex-1 bg-green-600 hover:bg-green-700 text-white font-medium py-3 px-6 rounded-full text-center transition duration-300">
                             <i class="fab fa-whatsapp mr-2"></i> Order via WhatsApp
                         </a>
                         <button onclick="closeModal('bed1-details')" class="flex-1 bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-3 px-6 rounded-full transition duration-300">
@@ -395,9 +417,9 @@
         <div class="container mx-auto px-4">
             <div class="max-w-4xl mx-auto text-center">
                 <h2 class="title-font text-3xl md:text-4xl font-bold mb-8">Our Story</h2>
-                <p class="text-lg mb-8">3 Woods was founded in 2010 by three friends who shared a passion for woodworking and sustainable craftsmanship. What began as a small workshop has grown into a respected furniture studio, but we've never lost sight of our roots.</p>
-                <p class="text-lg mb-8">Each piece in our collection is made by hand using traditional joinery techniques and locally sourced materials. We take pride in creating furniture that will last for generations, combining timeless design with exceptional durability.</p>
-                <p class="text-lg">"We don't just make furniture - we create heirlooms that tell stories."</p>
+                <p class="text-lg mb-8">During the COVID-19 period, a young man stopped working and thought of starting his own project that aligns with his hobby and his studies in interior design, leaving his previous job.</p>
+                <p class="text-lg mb-8">He then founded a project called 3 Woods, a personal venture specializing in decoration using natural wood. What began as a small passion project has grown into a respected furniture studio, but we've never lost sight of our roots.</p>
+                <p class="text-lg">Each piece in our collection is made by hand using traditional techniques and carefully selected materials. We take pride in creating furniture that combines functionality with artistic expression.</p>
             </div>
         </div>
     </section>
@@ -406,7 +428,6 @@
     <section id="contact" class="py-16 bg-white">
         <div class="container mx-auto px-4">
             <h2 class="title-font text-3xl md:text-4xl font-bold text-center text-amber-900 mb-12">Get In Touch</h2>
-            
             <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
                 <div>
                     <h3 class="title-font text-2xl font-bold text-amber-800 mb-4">Contact Information</h3>
@@ -415,14 +436,14 @@
                             <i class="fas fa-map-marker-alt text-amber-600 mt-1 mr-4"></i>
                             <div>
                                 <h4 class="font-bold text-amber-900">Workshop Address</h4>
-                                <p class="text-amber-800">123 Woodcraft Lane, Furniture District<br>Portland, OR 97205</p>
+                                <p class="text-amber-800">123 Woodcraft Lane<br>Dubai, UAE</p>
                             </div>
                         </div>
                         <div class="flex items-start">
                             <i class="fas fa-phone-alt text-amber-600 mt-1 mr-4"></i>
                             <div>
                                 <h4 class="font-bold text-amber-900">Phone</h4>
-                                <p class="text-amber-800">(503) 555-0198</p>
+                                <p class="text-amber-800">058 678 0012</p>
                             </div>
                         </div>
                         <div class="flex items-start">
@@ -439,9 +460,22 @@
                                 <p class="text-amber-800">Monday - Friday: 9am - 5pm<br>Saturday: 10am - 2pm<br>Sunday: Closed</p>
                             </div>
                         </div>
+                        <div class="flex items-start">
+                            <i class="fab fa-facebook text-amber-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-amber-900">Facebook</h4>
+                                <a href="https://www.facebook.com/profile.php?id=100050878643855" target="_blank" class="text-amber-800 hover:underline">3 Woods</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fab fa-instagram text-amber-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-amber-900">Instagram</h4>
+                                <a href="https://www.instagram.com/3.wood.s/" target="_blank" class="text-amber-800 hover:underline">@3.wood.s</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                
                 <div>
                     <h3 class="title-font text-2xl font-bold text-amber-800 mb-4">Send Us a Message</h3>
                     <form class="space-y-4">
@@ -476,22 +510,20 @@
                     <div class="text-3xl title-font text-amber-300 font-bold mr-2">3</div>
                     <div class="text-3xl title-font text-amber-200 font-bold">Woods</div>
                 </div>
-                
                 <div class="flex space-x-6 mb-4 md:mb-0">
-                    <a href="#" class="text-amber-300 hover:text-white">
+                    <a href="https://www.facebook.com/profile.php?id=100050878643855" class="text-amber-300 hover:text-white">
                         <i class="fab fa-facebook-f text-xl"></i>
                     </a>
-                    <a href="#" class="text-amber-300 hover:text-white">
+                    <a href="https://www.instagram.com/3.wood.s/" class="text-amber-300 hover:text-white">
                         <i class="fab fa-instagram text-xl"></i>
                     </a>
                     <a href="#" class="text-amber-300 hover:text-white">
                         <i class="fab fa-pinterest-p text-xl"></i>
                     </a>
                 </div>
-                
                 <div class="text-sm text-center md:text-right">
                     <p>&copy; 2023 3 Woods Furniture. All rights reserved.</p>
-                    <p class="mt-1">Handcrafted with care in Portland, Oregon</p>
+                    <p class="mt-1">Handcrafted with care in Hebron, Palestine</p>
                 </div>
             </div>
         </div>
@@ -502,7 +534,6 @@
         document.getElementById('menu-toggle').addEventListener('click', function() {
             const menu = document.getElementById('mobile-menu');
             menu.classList.toggle('open');
-            
             // Change icon
             const icon = this.querySelector('i');
             if (menu.classList.contains('open')) {
@@ -513,7 +544,7 @@
                 icon.classList.add('fa-bars');
             }
         });
-        
+
         // Close mobile menu when clicking a link
         document.querySelectorAll('#mobile-menu a').forEach(link => {
             link.addEventListener('click', function() {
@@ -522,31 +553,29 @@
                 document.getElementById('menu-toggle').querySelector('i').classList.add('fa-bars');
             });
         });
-        
+
         // Smooth scrolling for all links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
-                
                 if (this.getAttribute('href') === '#') return;
-                
                 document.querySelector(this.getAttribute('href')).scrollIntoView({
                     behavior: 'smooth'
                 });
             });
         });
-        
+
         // Modal functions
         function openModal(id) {
             document.getElementById(id).classList.remove('hidden');
             document.body.style.overflow = 'hidden';
         }
-        
+
         function closeModal(id) {
             document.getElementById(id).classList.add('hidden');
             document.body.style.overflow = 'auto';
         }
-        
+
         // Auto-open modal if URL has hash matching a modal ID
         window.addEventListener('DOMContentLoaded', () => {
             if (window.location.hash) {
@@ -556,7 +585,7 @@
                 }
             }
         });
-        
+
         // Set up click handlers for all product links
         document.querySelectorAll('[href*="-details"]').forEach(link => {
             link.addEventListener('click', function(e) {
